@@ -43,7 +43,7 @@ jobs:
           python -m pip install -e ".[dev]"
 
       - id: claude
-        uses: anthropics/claude-code-action@f27be6b65a4652f08a2ba3cff79114829b588967  # v1.0.252
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c  # v1.0.290
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           # No github_token: authenticate as the Claude GitHub App, so its pushes trigger CI.

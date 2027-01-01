@@ -62,7 +62,7 @@ jobs:
           echo "head_sha=$(jq -r '.headRefOid' .review/pr.json)" >> "$GITHUB_OUTPUT"
 
       - id: claude
-        uses: anthropics/claude-code-action@f27be6b65a4652f08a2ba3cff79114829b588967  # v1.0.252
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23  # v1.0.298
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}   # read-only; Claude posts nothing itself
